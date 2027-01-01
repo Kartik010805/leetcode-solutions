@@ -7,9 +7,7 @@ class Solution {
             while(!stack.isEmpty() && temperatures[stack.peek()]<temperatures[i]){
                 answer[stack.peek()]=i-stack.pop();
             }
-            
                 stack.push(i);
-            
         }
         return answer;
     }
